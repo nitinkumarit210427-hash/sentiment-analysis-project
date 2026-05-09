@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+## Setup
+1. Install Python 3.8+
+2. Install dependencies: `pip install -r requirements.txt`
+3. Run the notebook or script
+
+## Analysis Overview
+- Data preprocessing with NLTK
+- Feature extraction using TF-IDF and Count Vectorizer
+- Classification with Logistic Regression and Naive Bayes
+- Evaluation with accuracy and confusion matrix</content>
+<parameter name="filePath">c:\Users\Pooja\Downloads\Sentiment analysis\README.md
